@@ -2,7 +2,8 @@
 SI 338 Client Project UMSI Engaged Learning Office - Mobile View
 
    Citations:
-   - Color system drafted with help from Claude then reviewed by me.
+   - Color system drafted with help from Claude then reviewed by me
+   - I used help of Claude to figure out how to style card to have yellow highlight on top to give clear distinctions (for example, used in featured programs section)
 */
 
 * {
@@ -187,8 +188,6 @@ main {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.25rem;
-    max-width: 64rem;
-    margin: 0 auto;
     padding: 1.5rem 1rem 2.5rem;
 }
 
@@ -228,7 +227,6 @@ iframe {
     display: block;
     width: 100%;
     height: 48vw;
-    max-height: 22rem;
     margin-top: 1.25rem;
     border: 0;
     border-radius: 0.5rem;
@@ -236,8 +234,6 @@ iframe {
 
 main section img {
     width: 100%;
-    max-height: 22rem;
-    object-fit: cover;
     margin-bottom: 1.25rem;
     border-radius: 0.5rem;
 }
@@ -309,11 +305,6 @@ main section img {
 .programs > p {
     grid-column: 1 / -1;
     margin: 0;
-}
-
-.programs > img {
-    grid-column: 1 / -1;
-    margin: 0.25rem 0;
 }
 
 .programs article {
