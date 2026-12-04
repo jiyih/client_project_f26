@@ -7,10 +7,11 @@
     <link rel="icon" href="images/umsi-logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-    <header>
+    <header id="top">
         <a class="skip-link" href="#main">Skip to Main Content</a>
 
         <a class="brand" href="index.html">
@@ -80,71 +81,78 @@
             </ul>
         </section>
 
-        <section>
+        <section class="split">
             <h2>Build Relationships with Your Team and Partners</h2>
 
+            <div class="split-text">
+                <p>
+                    Engaged learning often involves collaborating with people
+                    from different backgrounds, disciplines, and organizations.
+                    Building relationships early can help establish trust and
+                    create a supportive environment for your work.
+                </p>
+
+                <p>
+                    Take time to introduce yourself, learn about your teammates
+                    and partners, and understand the perspectives that each
+                    person brings to the project.
+                </p>
+
+                <h3>Establish Team Expectations</h3>
+
+                <ul>
+                    <li>Discuss each team member's role and responsibilities.</li>
+                    <li>Identify preferred methods of communication.</li>
+                    <li>Establish regular meeting times and check-ins.</li>
+                    <li>Discuss how your team will make decisions and address challenges.</li>
+                    <li>Agree on how project updates and feedback will be shared.</li>
+                </ul>
+
+                <p>
+                    Establishing these expectations early can help your team
+                    communicate effectively and work toward shared goals.
+                </p>
+
+            </div>
+
             <img src="images/umsi-orientation.jpg" alt="Smiling UMSI students work together, adding colorful sticky notes to a brainstorming poster on the wall.">
-
-            <p>
-                Engaged learning often involves collaborating with people
-                from different backgrounds, disciplines, and organizations.
-                Building relationships early can help establish trust and
-                create a supportive environment for your work.
-            </p>
-
-            <p>
-                Take time to introduce yourself, learn about your teammates
-                and partners, and understand the perspectives that each
-                person brings to the project.
-            </p>
-
-            <h3>Establish Team Expectations</h3>
-
-            <ul>
-                <li>Discuss each team member's role and responsibilities.</li>
-                <li>Identify preferred methods of communication.</li>
-                <li>Establish regular meeting times and check-ins.</li>
-                <li>Discuss how your team will make decisions and address challenges.</li>
-                <li>Agree on how project updates and feedback will be shared.</li>
-            </ul>
-
-            <p>
-                Establishing these expectations early can help your team
-                communicate effectively and work toward shared goals.
-            </p>
         </section>
 
-        <section>
+        <section class="split">
             <h2>Set Your Learning Goals</h2>
 
-            <p>
-                Engaged learning is an opportunity to apply what you have
-                learned in the classroom while developing new professional
-                and personal skills.
-            </p>
+            <div class="split-text">
+                <p>
+                    Engaged learning is an opportunity to apply what you have
+                    learned in the classroom while developing new professional
+                    and personal skills.
+                </p>
 
-            <p>
-                At the beginning of your experience, consider what you
-                hope to learn and how your work will contribute to your
-                academic, professional, and personal development.
-            </p>
+                <p>
+                    At the beginning of your experience, consider what you
+                    hope to learn and how your work will contribute to your
+                    academic, professional, and personal development.
+                </p>
 
-            <h3>Questions to Guide Your Goals</h3>
+                <h3>Questions to Guide Your Goals</h3>
 
-            <ul>
-                <li>What skills do I want to develop during this experience?</li>
-                <li>How can I apply knowledge from my coursework?</li>
-                <li>What new perspectives or experiences do I hope to gain?</li>
-                <li>How will I evaluate my personal progress?</li>
-                <li>What do I hope to contribute to my team or project partner?</li>
-            </ul>
+                <ul>
+                    <li>What skills do I want to develop during this experience?</li>
+                    <li>How can I apply knowledge from my coursework?</li>
+                    <li>What new perspectives or experiences do I hope to gain?</li>
+                    <li>How will I evaluate my personal progress?</li>
+                    <li>What do I hope to contribute to my team or project partner?</li>
+                </ul>
 
-            <p>
-                Consider writing down your goals at the beginning of
-                your experience. You can revisit them throughout your
-                project to reflect on your progress and identify
-                opportunities for growth.
-            </p>
+                <p>
+                    Consider writing down your goals at the beginning of
+                    your experience. You can revisit them throughout your
+                    project to reflect on your progress and identify
+                    opportunities for growth.
+                </p>
+            </div>
+
+            <img src="images/umsi-goal-setting.jpg" alt="Two UMSI students talk through ideas at their laptops during a workshop, with project slides displayed on screens behind them.">
         </section>
 
         <section>
@@ -160,15 +168,26 @@
 
             <h3>Getting Started Checklist</h3>
 
-            <ul class="checklist">
-                <li>Review your project goals and expected deliverables.</li>
-                <li>Meet your team members and project partners.</li>
-                <li>Clarify your role and responsibilities.</li>
-                <li>Establish communication methods and meeting schedules.</li>
-                <li>Identify important deadlines and project milestones.</li>
-                <li>Set personal learning goals for your experience.</li>
-                <li>Ask questions about anything that is unclear.</li>
-            </ul>
+            <p>Check off each step as you finish it. Your progress is saved in this browser, so you can come back later.</p>
+
+            <div class="checklist-tracker" data-checklist="starting">
+                <div class="checklist-progress" hidden>
+                    <label for="starting-progress">Your progress</label>
+                    <progress id="starting-progress" max="7" value="0">0 of 7</progress>
+                    <p class="progress-text" role="status">0 of 7 complete</p>
+                    <button type="button" class="checklist-reset">Reset checklist</button>
+                </div>
+
+                <ul class="checklist">
+                    <li><input type="checkbox" id="starting-1"><label for="starting-1">Review your project goals and expected deliverables.</label></li>
+                    <li><input type="checkbox" id="starting-2"><label for="starting-2">Meet your team members and project partners.</label></li>
+                    <li><input type="checkbox" id="starting-3"><label for="starting-3">Clarify your role and responsibilities.</label></li>
+                    <li><input type="checkbox" id="starting-4"><label for="starting-4">Establish communication methods and meeting schedules.</label></li>
+                    <li><input type="checkbox" id="starting-5"><label for="starting-5">Identify important deadlines and project milestones.</label></li>
+                    <li><input type="checkbox" id="starting-6"><label for="starting-6">Set personal learning goals for your experience.</label></li>
+                    <li><input type="checkbox" id="starting-7"><label for="starting-7">Ask questions about anything that is unclear.</label></li>
+                </ul>
+            </div>
         </section>
 
         <section>
@@ -195,7 +214,7 @@
             </ul>
         </section>
 
-        <aside class="callout">
+        <div class="callout">
             <h2>Need Additional Support?</h2>
 
             <p>
@@ -214,23 +233,54 @@
                     Learn more about the Engaged Learning Office
                 </a>
             </p>
-        </aside>
+        </div>
 
     </main>
 
     <footer>
-        <p>
-            University of Michigan School of Information |
-            <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">
-                Engaged Learning Office
-            </a>
-        </p>
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Engaged Learning Office</h2>
+                <p>University of Michigan School of Information</p>
+                <address>
+                    <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
+                </address>
+                <p>
+                    <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">About the Engaged Learning Office</a>
+                </p>
+            </div>
 
-        <address>
-            <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
-        </address>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h2>Explore the Guide</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="prep.html">Preparing for Your Experience</a></li>
+                    <li><a href="starting.html">Starting Your Experience</a></li>
+                    <li><a href="during.html">During Your Experience</a></li>
+                    <li><a href="during.html#wrap-up">Wrap Up and Move Forward</a></li>
+                </ul>
+            </nav>
 
-        <p>&copy; 2026 Regents of the University of Michigan</p>
+            <div class="footer-connect">
+                <h2>Stay Connected</h2>
+                <p>Get updates about ELO programs, workshops, and events every week.</p>
+                <a class="footer-button" href="https://umsi.info/elo-newsletter">Sign up for the ELO newsletter</a>
+                <p>Follow UMSI on social media:</p>
+                <ul class="social-links" aria-label="UMSI social media">
+                    <li><a href="https://www.instagram.com/umschoolofinformation">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/school/university-of-michigan---school-of-information/">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/user/schoolofinformation">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/uomsi/">Facebook</a></li>
+                    <li><a href="https://x.com/umsi">X</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <!-- Year is updated by js/main.js so it never goes out of date -->
+            <p>&copy; <span id="year">2026</span> Regents of the University of Michigan</p>
+            <a href="#top">Back to top</a>
+        </div>
     </footer>
 </body>
 </html>
