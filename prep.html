@@ -7,10 +7,11 @@
     <link rel="icon" href="images/umsi-logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-    <header>
+    <header id="top">
         <a class="skip-link" href="#main">Skip to Main Content</a>
 
         <a class="brand" href="index.html">
@@ -158,44 +159,48 @@
             </article>
         </section>
 
-        <section>
+        <section class="split">
             <h2>Understand Your Project and Its Context</h2>
 
-            <p>
-                Before beginning an engaged learning experience,
-                take time to learn about the organization,
-                community, or project you will be working with.
-            </p>
+            <div class="split-text">
+                <p>
+                    Before beginning an engaged learning experience,
+                    take time to learn about the organization,
+                    community, or project you will be working with.
+                </p>
 
-            <p>
-                Understanding the context of your work can help
-                you recognize the needs and priorities of your
-                project partners and prepare to contribute
-                in a meaningful way.
-            </p>
+                <p>
+                    Understanding the context of your work can help
+                    you recognize the needs and priorities of your
+                    project partners and prepare to contribute
+                    in a meaningful way.
+                </p>
 
-            <h3>Questions to Consider</h3>
+                <h3>Questions to Consider</h3>
 
-            <ul>
-                <li>What is the purpose of the project or organization?</li>
-                <li>Who are the people or communities involved?</li>
-                <li>What challenges or needs does the project aim to address?</li>
-                <li>What do I already know about the project context?</li>
-                <li>What assumptions might I have about the people or issues involved?</li>
-                <li>What additional information should I learn before starting?</li>
-            </ul>
+                <ul>
+                    <li>What is the purpose of the project or organization?</li>
+                    <li>Who are the people or communities involved?</li>
+                    <li>What challenges or needs does the project aim to address?</li>
+                    <li>What do I already know about the project context?</li>
+                    <li>What assumptions might I have about the people or issues involved?</li>
+                    <li>What additional information should I learn before starting?</li>
+                </ul>
 
-            <p>
-                Consider researching your project partner's
-                mission, background, and previous work before
-                your first meeting.
-            </p>
+                <p>
+                    Consider researching your project partner's
+                    mission, background, and previous work before
+                    your first meeting.
+                </p>
 
-            <p>
-                Remember that your initial understanding may
-                change as you learn more from the people
-                directly involved in the project.
-            </p>
+                <p>
+                    Remember that your initial understanding may
+                    change as you learn more from the people
+                    directly involved in the project.
+                </p>
+            </div>
+
+            <img src="images/umsi-research.jpg" alt="Two students work side by side on their laptops at a table in a bright campus building.">
         </section>
 
         <section>
@@ -305,19 +310,30 @@
             <p>
                 Use this checklist to review the steps
                 you can take before starting your
-                engaged learning experience.
+                engaged learning experience. Check off each
+                step as you finish it. Your progress is saved
+                in this browser, so you can come back later.
             </p>
 
-            <ul class="checklist">
-                <li>Explore engaged learning opportunities that align with your interests.</li>
-                <li>Understand the purpose and expectations of your experience.</li>
-                <li>Learn about your project partner or organization.</li>
-                <li>Identify your personal and professional learning goals.</li>
-                <li>Review your existing skills and identify areas for growth.</li>
-                <li>Prepare questions for your team or project partner.</li>
-                <li>Consider your responsibilities and ethical expectations.</li>
-                <li>Review important dates, requirements, and next steps.</li>
-            </ul>
+            <div class="checklist-tracker" data-checklist="prep">
+                <div class="checklist-progress" hidden>
+                    <label for="prep-progress">Your progress</label>
+                    <progress id="prep-progress" max="8" value="0">0 of 8</progress>
+                    <p class="progress-text" role="status">0 of 8 complete</p>
+                    <button type="button" class="checklist-reset">Reset checklist</button>
+                </div>
+
+                <ul class="checklist">
+                    <li><input type="checkbox" id="prep-1"><label for="prep-1">Explore engaged learning opportunities that align with your interests.</label></li>
+                    <li><input type="checkbox" id="prep-2"><label for="prep-2">Understand the purpose and expectations of your experience.</label></li>
+                    <li><input type="checkbox" id="prep-3"><label for="prep-3">Learn about your project partner or organization.</label></li>
+                    <li><input type="checkbox" id="prep-4"><label for="prep-4">Identify your personal and professional learning goals.</label></li>
+                    <li><input type="checkbox" id="prep-5"><label for="prep-5">Review your existing skills and identify areas for growth.</label></li>
+                    <li><input type="checkbox" id="prep-6"><label for="prep-6">Prepare questions for your team or project partner.</label></li>
+                    <li><input type="checkbox" id="prep-7"><label for="prep-7">Consider your responsibilities and ethical expectations.</label></li>
+                    <li><input type="checkbox" id="prep-8"><label for="prep-8">Review important dates, requirements, and next steps.</label></li>
+                </ul>
+            </div>
         </section>
 
         <section>
@@ -350,7 +366,7 @@
             </ul>
         </section>
 
-        <aside class="callout">
+        <div class="callout">
             <h2>Need Additional Support?</h2>
 
             <p>
@@ -369,23 +385,54 @@
                     Learn more about the Engaged Learning Office
                 </a>
             </p>
-        </aside>
+        </div>
 
     </main>
 
     <footer>
-        <p>
-            University of Michigan School of Information |
-            <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">
-                Engaged Learning Office
-            </a>
-        </p>
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Engaged Learning Office</h2>
+                <p>University of Michigan School of Information</p>
+                <address>
+                    <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
+                </address>
+                <p>
+                    <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">About the Engaged Learning Office</a>
+                </p>
+            </div>
 
-        <address>
-            <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
-        </address>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h2>Explore the Guide</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="prep.html">Preparing for Your Experience</a></li>
+                    <li><a href="starting.html">Starting Your Experience</a></li>
+                    <li><a href="during.html">During Your Experience</a></li>
+                    <li><a href="during.html#wrap-up">Wrap Up and Move Forward</a></li>
+                </ul>
+            </nav>
 
-        <p>&copy; 2026 Regents of the University of Michigan</p>
+            <div class="footer-connect">
+                <h2>Stay Connected</h2>
+                <p>Get updates about ELO programs, workshops, and events every week.</p>
+                <a class="footer-button" href="https://umsi.info/elo-newsletter">Sign up for the ELO newsletter</a>
+                <p>Follow UMSI on social media:</p>
+                <ul class="social-links" aria-label="UMSI social media">
+                    <li><a href="https://www.instagram.com/umschoolofinformation">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/school/university-of-michigan---school-of-information/">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/user/schoolofinformation">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/uomsi/">Facebook</a></li>
+                    <li><a href="https://x.com/umsi">X</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <!-- Year is updated by js/main.js so it never goes out of date -->
+            <p>&copy; <span id="year">2026</span> Regents of the University of Michigan</p>
+            <a href="#top">Back to top</a>
+        </div>
     </footer>
 </body>
 </html>

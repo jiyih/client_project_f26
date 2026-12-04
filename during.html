@@ -7,10 +7,11 @@
     <link rel="icon" href="images/umsi-logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-    <header>
+    <header id="top">
         <a class="skip-link" href="#main">Skip to Main Content</a>
 
         <a class="brand" href="index.html">
@@ -56,86 +57,93 @@
             </p>
         </section>
 
-        <section>
+        <section class="split">
             <h2>Manage Your Project and Stay Organized</h2>
 
-            <p>
-                Managing your time and responsibilities is an important
-                part of working on an engaged learning project.
-                As your project progresses, you may need to balance
-                multiple tasks, adjust your priorities, and respond
-                to changing expectations.
-            </p>
+            <div class="split-text">
+                <p>
+                    Managing your time and responsibilities is an important
+                    part of working on an engaged learning project.
+                    As your project progresses, you may need to balance
+                    multiple tasks, adjust your priorities, and respond
+                    to changing expectations.
+                </p>
 
-            <p>
-                Establishing a clear process for tracking your work
-                can help you stay focused and ensure that your team
-                is making progress toward its goals.
-            </p>
+                <p>
+                    Establishing a clear process for tracking your work
+                    can help you stay focused and ensure that your team
+                    is making progress toward its goals.
+                </p>
 
-            <h3>Project Management Tips</h3>
+                <h3>Project Management Tips</h3>
 
-            <ul>
-                <li>Break larger project goals into smaller, manageable tasks.</li>
-                <li>Establish deadlines and milestones for important deliverables.</li>
-                <li>Use a shared project management tool to track progress and responsibilities.</li>
-                <li>Check in regularly with your team to discuss completed work and upcoming tasks.</li>
-                <li>Revisit your project goals and adjust your plans when necessary.</li>
-            </ul>
+                <ul>
+                    <li>Break larger project goals into smaller, manageable tasks.</li>
+                    <li>Establish deadlines and milestones for important deliverables.</li>
+                    <li>Use a shared project management tool to track progress and responsibilities.</li>
+                    <li>Check in regularly with your team to discuss completed work and upcoming tasks.</li>
+                    <li>Revisit your project goals and adjust your plans when necessary.</li>
+                </ul>
 
-            <p>
-                Remember that project plans may change as new information
-                and challenges arise. Being flexible and communicating
-                changes with your team can help you navigate these
-                situations effectively.
-            </p>
+                <p>
+                    Remember that project plans may change as new information
+                    and challenges arise. Being flexible and communicating
+                    changes with your team can help you navigate these
+                    situations effectively.
+                </p>
+            </div>
+
+            <img src="images/umsi-project-planning.jpg" alt="Three students in Michigan sweatshirts sit around a table with laptops, smiling and talking during a team meeting.">
         </section>
 
-        <section>
+        <section class="split">
             <h2>Communicate and Collaborate with Your Team</h2>
 
+            <div class="split-text">
+                <p>
+                    Effective communication is essential to a successful
+                    engaged learning experience. Whether you are working
+                    with fellow students, faculty, or an external
+                    organization, keeping everyone informed can help
+                    your team work toward shared goals.
+                </p>
+
+                <p>
+                    Throughout your project, make an effort to communicate
+                    your progress, ask questions, and listen to the
+                    perspectives of others.
+                </p>
+
+                <h3>Maintain Effective Communication</h3>
+
+                <ul>
+                    <li>Provide regular updates on your progress and responsibilities.</li>
+                    <li>Communicate any challenges or delays as early as possible.</li>
+                    <li>Ask for clarification when project expectations are unclear.</li>
+                    <li>Listen actively to feedback from teammates and project partners.</li>
+                    <li>Document important decisions and next steps after meetings.</li>
+                </ul>
+
+                <h3>Working with Your Project Partner</h3>
+
+                <p>
+                    If your engaged learning experience involves working
+                    with an external organization or community partner,
+                    maintaining a strong relationship is an important
+                    part of your project.
+                </p>
+
+                <p>
+                    Be respectful of your partner's time, communicate
+                    your progress consistently, and remain open to their
+                    feedback. Remember that your work should address
+                    the needs and goals of the people or organizations
+                    you are collaborating with.
+                </p>
+
+            </div>
+
             <img src="images/umsi-viewbook.jpg" alt="UMSI students chat and laugh while working side by side at computers in a shared workspace.">
-
-            <p>
-                Effective communication is essential to a successful
-                engaged learning experience. Whether you are working
-                with fellow students, faculty, or an external
-                organization, keeping everyone informed can help
-                your team work toward shared goals.
-            </p>
-
-            <p>
-                Throughout your project, make an effort to communicate
-                your progress, ask questions, and listen to the
-                perspectives of others.
-            </p>
-
-            <h3>Maintain Effective Communication</h3>
-
-            <ul>
-                <li>Provide regular updates on your progress and responsibilities.</li>
-                <li>Communicate any challenges or delays as early as possible.</li>
-                <li>Ask for clarification when project expectations are unclear.</li>
-                <li>Listen actively to feedback from teammates and project partners.</li>
-                <li>Document important decisions and next steps after meetings.</li>
-            </ul>
-
-            <h3>Working with Your Project Partner</h3>
-
-            <p>
-                If your engaged learning experience involves working
-                with an external organization or community partner,
-                maintaining a strong relationship is an important
-                part of your project.
-            </p>
-
-            <p>
-                Be respectful of your partner's time, communicate
-                your progress consistently, and remain open to their
-                feedback. Remember that your work should address
-                the needs and goals of the people or organizations
-                you are collaborating with.
-            </p>
         </section>
 
         <section>
@@ -259,6 +267,95 @@
             </p>
         </section>
 
+        <!-- Wrap-up sections added for Deliverable #3 so the Home page "Wrap Up and Move Forward" card has a matching destination.
+             Content drafted with help from Claude (Anthropic) and reviewed/edited by me. -->
+        <section class="split" id="wrap-up">
+            <h2>Wrap Up and Move Forward</h2>
+
+            <div class="split-text">
+                <p>
+                    The end of an engaged learning experience is just as
+                    important as the beginning. A thoughtful closeout leaves
+                    your partner with work they can keep using, and leaves you
+                    with a clear picture of what you accomplished and learned.
+                </p>
+
+                <h3>Complete a Responsible Handoff</h3>
+
+                <ul>
+                    <li>Deliver final files in formats your partner can open, edit, and maintain without you.</li>
+                    <li>Write short documentation that explains how your work was created and how to update it.</li>
+                    <li>Transfer shared folders, accounts, and tools to the right person, then remove your own access if appropriate.</li>
+                    <li>Delete or return private or sensitive data as your project agreement requires.</li>
+                    <li>Share open questions and recommended next steps so the work can continue.</li>
+                    <li>Thank your partner and the people who supported your project.</li>
+                </ul>
+
+                <h3>Evaluate Your Impact</h3>
+
+                <ul>
+                    <li>Compare your final deliverables to the goals you set at the start of the project.</li>
+                    <li>Ask your partner what was most useful and what could be improved.</li>
+                    <li>Identify who will benefit from your work and how they will use it.</li>
+                    <li>Note results you can describe or measure, such as time saved, people reached, or problems solved.</li>
+                </ul>
+            </div>
+
+            <img src="images/umsi-final-presentation.jpg" alt="A smiling student at a University of Michigan Museum of Natural History booth explains her work to visitors at a busy campus showcase event.">
+        </section>
+
+        <section>
+            <h2>Turn Your Experience into Career Evidence</h2>
+
+            <p>
+                Employers want to know what you did, how you did it,
+                and what changed because of your work. Use this formula
+                when you write resume bullets or answer interview questions:
+            </p>
+
+            <p class="formula">
+                <strong>Action verb</strong> + <strong>what you did</strong> +
+                <strong>skill or method you used</strong> + <strong>result or impact</strong>
+            </p>
+
+            <p class="example">
+                Example: Redesigned a volunteer sign-up page for a local
+                nonprofit using usability testing with community members,
+                making it easier for new volunteers to register.
+            </p>
+
+            <h3>Build Your Portfolio</h3>
+
+            <ul>
+                <li>Ask your partner for permission before sharing project work publicly.</li>
+                <li>Show your process, such as research, sketches, and iterations, not just the final product.</li>
+                <li>Explain your specific role when you worked as part of a team.</li>
+                <li>Ask a supervisor or partner whether they are willing to be a reference.</li>
+            </ul>
+
+            <h3>Closeout Checklist</h3>
+
+            <p>Check off each step as you finish it. Your progress is saved in this browser, so you can come back later.</p>
+
+            <div class="checklist-tracker" data-checklist="wrap-up">
+                <div class="checklist-progress" hidden>
+                    <label for="wrap-up-progress">Your progress</label>
+                    <progress id="wrap-up-progress" max="6" value="0">0 of 6</progress>
+                    <p class="progress-text" role="status">0 of 6 complete</p>
+                    <button type="button" class="checklist-reset">Reset checklist</button>
+                </div>
+
+                <ul class="checklist">
+                    <li><input type="checkbox" id="wrap-up-1"><label for="wrap-up-1">Deliver final files and documentation to your partner.</label></li>
+                    <li><input type="checkbox" id="wrap-up-2"><label for="wrap-up-2">Return, transfer, or delete project data and account access.</label></li>
+                    <li><input type="checkbox" id="wrap-up-3"><label for="wrap-up-3">Ask your partner for feedback on your work.</label></li>
+                    <li><input type="checkbox" id="wrap-up-4"><label for="wrap-up-4">Compare your results to your original learning goals.</label></li>
+                    <li><input type="checkbox" id="wrap-up-5"><label for="wrap-up-5">Write two or three resume bullets about your project.</label></li>
+                    <li><input type="checkbox" id="wrap-up-6"><label for="wrap-up-6">Add the project to your portfolio, with permission.</label></li>
+                </ul>
+            </div>
+        </section>
+
         <section>
             <h2>Continue Your Engaged Learning Journey</h2>
 
@@ -269,8 +366,10 @@
             </p>
 
             <p>
-                Use the following pages to review earlier stages
-                of your experience or explore additional resources.
+                When your project ends, use the
+                <a href="#wrap-up">Wrap Up and Move Forward</a> section
+                above. You can also review earlier stages of your
+                experience on the pages below.
             </p>
 
             <ul class="next-links">
@@ -286,7 +385,7 @@
             </ul>
         </section>
 
-        <aside class="callout">
+        <div class="callout">
             <h2>Need Additional Support?</h2>
 
             <p>
@@ -306,23 +405,54 @@
                     Learn more about the Engaged Learning Office
                 </a>
             </p>
-        </aside>
+        </div>
 
     </main>
 
     <footer>
-        <p>
-            University of Michigan School of Information |
-            <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">
-                Engaged Learning Office
-            </a>
-        </p>
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Engaged Learning Office</h2>
+                <p>University of Michigan School of Information</p>
+                <address>
+                    <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
+                </address>
+                <p>
+                    <a href="https://www.si.umich.edu/programs/engaged-learning/about-engaged-learning-office">About the Engaged Learning Office</a>
+                </p>
+            </div>
 
-        <address>
-            <a href="mailto:umsi.engagement@umich.edu">umsi.engagement@umich.edu</a>
-        </address>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h2>Explore the Guide</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="prep.html">Preparing for Your Experience</a></li>
+                    <li><a href="starting.html">Starting Your Experience</a></li>
+                    <li><a href="during.html">During Your Experience</a></li>
+                    <li><a href="during.html#wrap-up">Wrap Up and Move Forward</a></li>
+                </ul>
+            </nav>
 
-        <p>&copy; 2026 Regents of the University of Michigan</p>
+            <div class="footer-connect">
+                <h2>Stay Connected</h2>
+                <p>Get updates about ELO programs, workshops, and events every week.</p>
+                <a class="footer-button" href="https://umsi.info/elo-newsletter">Sign up for the ELO newsletter</a>
+                <p>Follow UMSI on social media:</p>
+                <ul class="social-links" aria-label="UMSI social media">
+                    <li><a href="https://www.instagram.com/umschoolofinformation">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/school/university-of-michigan---school-of-information/">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/user/schoolofinformation">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/uomsi/">Facebook</a></li>
+                    <li><a href="https://x.com/umsi">X</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <!-- Year is updated by js/main.js so it never goes out of date -->
+            <p>&copy; <span id="year">2026</span> Regents of the University of Michigan</p>
+            <a href="#top">Back to top</a>
+        </div>
     </footer>
 </body>
 </html>
